@@ -555,7 +555,7 @@
     pharmacies.forEach(p => {
       const isAdded = p.source === 'added';
       const color = isAdded ? '#6E5AA8' : '#D98C2B';
-      const circleColor = isAdded ? '#6E5AA8' : '#C1483A';
+      const circleColor = isAdded ? '#6E5AA8' : '#0B5D52';
 
       const marker = L.marker([p.lat, p.lng], { icon: pharmIcon(color) });
       let popup = `<b>${escapeHtml(p.name)}</b>` +
